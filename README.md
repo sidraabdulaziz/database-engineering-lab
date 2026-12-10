@@ -76,7 +76,7 @@ The [PHP PDO order service](src/OrderService.php) groups stock reservations, ord
 **Clone the repository**
 
 ```bash
-git clone https://github.com/SidraDevLab/database-engineering-lab.git
+git clone https://github.com/sidraabdulaziz/database-engineering-lab.git
 cd database-engineering-lab
 ```
 
@@ -106,4 +106,4 @@ The SQLite SQL workflow has been exercised locally. The MySQL schema and PHP PDO
 <h2 align="center">Let's Work Together</h2>
 <p align="center">PHP Development · Database Engineering · Backend Solutions</p>
 <p align="center"><strong><a href="https://www.fiverr.com/s/jyo2807">Hire me on Fiverr</a> · <a href="https://www.linkedin.com/in/sidra-abdul-aziz/">Connect on LinkedIn</a></strong></p>
-<p align="center">Developed by <a href="https://github.com/SidraDevLab">Sidra DevLab</a></p>
+<p align="center">Developed by <a href="https://github.com/sidraabdulaziz">Sidra Aziz</a></p>
